@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rasad ERP</title>
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<script>document.documentElement.dataset.theme = localStorage.getItem('theme') || 'light';</script>
+</head>
+<body class="out">
+<aside id="side" class="noprint">
+  <a class="brand" href="#/"><img src="/logo.svg" alt="" width="34" height="34"><span>Rasad<b>ERP</b></span></a>
+  <nav id="nav" aria-label="Main"></nav>
+  <div class="side-foot"><div id="who"></div><button id="logout" class="ghost" title="Log out"></button></div>
+</aside>
+<div id="scrim" class="noprint"></div>
+<div class="app">
+  <div class="chrome noprint">
+  <header class="top">
+    <button id="menu" class="icon" title="Menu" aria-label="Menu"></button>
+    <button id="search" class="search" aria-label="Search"><span></span><span class="ph">Search medicines, parties, bill no…</span><kbd>Ctrl K</kbd></button>
+    <div class="top-right">
+      <span id="shop" class="shop"></span>
+      <button id="help" class="icon" title="Keyboard shortcuts (?)" aria-label="Keyboard shortcuts"></button>
+      <div class="bellwrap"><button id="bell" class="icon" title="Alerts" aria-label="Alerts"></button><span id="badge" class="badge" hidden></span>
+        <div id="notes" class="pop" hidden></div></div>
+      <button id="theme" class="icon" title="Dark / light" aria-label="Switch theme"></button>
+    </div>
+  </header>
+  </div>
+  <main id="main"></main>
+</div>
+<aside id="drawer" class="drawer noprint" aria-hidden="true"><div class="dhead"><b id="dtitle"></b><button class="icon" id="dclose" aria-label="Close"></button></div><div id="dbody"></div></aside>
+<dialog id="pal" class="pal"><input id="palq" placeholder="Type a page, medicine, party or bill number…" autocomplete="off"><div id="palres"></div>
+  <p class="hint"><kbd>↑</kbd><kbd>↓</kbd> move · <kbd>Enter</kbd> open · <kbd>Esc</kbd> close</p></dialog>
+<dialog id="keys" class="keysdlg"><div id="keysbody"></div><form method="dialog"><button>Close</button></form></dialog>
+<dialog id="cam" class="camdlg"><video id="camv" playsinline muted></video><p>Point the camera at a barcode. Last read: <b id="camlast">–</b></p><form method="dialog"><button>Done</button></form></dialog>
+<div id="tip" role="tooltip"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="/code128.js"></script>
+<script src="/xlsx.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
