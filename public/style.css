@@ -344,3 +344,4 @@ body.out main { padding: 0; }
   .kpi { padding: 12px; } .kpi .v { font-size: 19px; } .kpi .t .ico { display: none; }
   .hello .quick { margin-left: 0; }
 }
+.login .demo { margin: 4px 0 0; padding: 8px 10px; font-size: 12.5px; line-height: 1.4; background: #fff8d6; border: 1px solid #e0c860; color: #4a3d00; }
