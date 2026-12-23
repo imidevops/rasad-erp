@@ -1,6 +1,7 @@
 # Rasad ERP – redesigned portal (`portal2/`)
 
 Keyboard-first POS, inventory and accounts portal for pharmacies, distributors and retail shops.
+**Live demo:** https://rasad-erp.onrender.com (made-up data; password `demo1234` for admin / manager1 / cashier1; the first visit after a quiet spell can take about a minute).
 Zero-dependency Node.js app with its own SQLite database. See also [rasad-erp-classic](https://github.com/imidevops/rasad-erp-classic): the earlier classic version, kept for comparison.
 User guide (PDF): [docs/Rasad_ERP_User_Guide.pdf](docs/Rasad_ERP_User_Guide.pdf).
 
